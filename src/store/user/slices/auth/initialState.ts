@@ -1,6 +1,6 @@
 import { Session, User } from '@auth/core/types';
 import {
-  ActiveSessionResource,
+  SignedInSessionResource,
   SignInProps,
   SignOut,
   UserProfileProps,
@@ -12,7 +12,7 @@ import { LobeUser } from '@/types/user';
 export interface UserAuthState {
   clerkOpenUserProfile?: (props?: UserProfileProps) => void;
 
-  clerkSession?: ActiveSessionResource;
+  clerkSession?: SignedInSessionResource;
   clerkSignIn?: (props?: SignInProps) => void;
   clerkSignOut?: SignOut;
   clerkUser?: UserResource;
